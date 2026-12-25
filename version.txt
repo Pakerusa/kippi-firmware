@@ -1,3 +1,3 @@
-1.0.0
-1676880
-Die erste Version.
+1.1.0
+1696704
+Viele neue Outfits, lebendige Launen und eine Einweisung für den Start.
