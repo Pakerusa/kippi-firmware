@@ -1,3 +1,3 @@
-1.1.6
-1702144
-Der Lagesensor startet zuverlässiger.
+1.1.7
+1702304
+Kippi schläft richtig ein und wacht beim Antippen zuverlässig auf.
