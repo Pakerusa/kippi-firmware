@@ -1,3 +1,3 @@
-1.1.13
-1719360
-Handy verbindet sich von selbst, Kamera statt Lampe, Timer bleibt sichtbar, schaltet sich vergessen selbst aus.
+1.1.14
+2184816
+Ort fürs Wetter: am Handy ein paar Buchstaben tippen und aus Vorschlägen auswählen.
